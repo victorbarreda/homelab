@@ -1,0 +1,3 @@
+# Location on the Proxmox host: /etc/cron.d/apagado
+# Shuts the server down at 22:30, Monday to Thursday.
+30 22 * * 1-4 root /sbin/shutdown -h now

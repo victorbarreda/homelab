@@ -1,0 +1,18 @@
+# Settings changed or reviewed. Everything else keeps its default value.
+
+max-players=10
+difficulty=normal
+
+# Lower distances reduce the load on the CPU.
+view-distance=8
+simulation-distance=6
+
+# Needed by mods with flying mounts. Otherwise the server may kick players.
+allow-flight=true
+
+# Access control
+online-mode=true
+white-list=true
+enforce-whitelist=true
+enable-command-block=false
+enable-rcon=false
